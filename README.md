@@ -106,13 +106,7 @@ I'm a B.Tech Computer Science student specializing in AI/ML at Christ University
 
 <br/>
 
-## 📈 Contribution Graph
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph-six-swart.vercel.app/graph?username=YashwanthReddyPuli&theme=github-compact&hide_border=false&border_color=8b5cf6&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&v=7" width="95%"/>
-
-</div>
 
 <br/>
 
